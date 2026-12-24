@@ -2,7 +2,7 @@
 
 Single-file HTML-webapplicatie voor de beveiliging van **UMC Utrecht**: diensten beheren, beveiligingsrondes loggen en live samenwerken over meerdere apparaten (iPads, iPhones, desktops). Draait op 6–7 gelijktijdige sessies en synchroniseert live via Firebase Realtime Database.
 
-**Actuele versie:** v3.93.5 (24 december 2026). De versie in de code (`APP_VERSION` in `index.html`) is leidend.
+**Actuele versie:** v3.93.6 (24 december 2026). De versie in de code (`APP_VERSION` in `index.html`) is leidend.
 
 ## Functionaliteit
 
